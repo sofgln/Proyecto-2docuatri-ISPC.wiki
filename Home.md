@@ -84,7 +84,7 @@ También se acordó un estudio y prácticas de implementación de estas metodolo
 
 <br />
 
-### Resumen de la reunión
+# Resumen de la reunión
 
 Por un tema de horarios se *dividirán en 2(dos) equipos de 5(cinco) integrantes.** Estos serán seleccionados en base a sus horarios de disponibilidad y trabajaran en un formato **Pair Programming**
 
@@ -98,12 +98,12 @@ Se incorporaron estudios y practicas no relacionadas al ISPC para incorporar dic
 
 <br />
 
-### Documentos presentados
+# Documentos presentados
 
 No se presentaron documentos en esta celebración
 
 <br />
 
-### Próximas reuniones
+# Próximas reuniones
 
 No se acordaron próximas reuniones en esta celebración
