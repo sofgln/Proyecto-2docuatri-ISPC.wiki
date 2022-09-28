@@ -8,7 +8,7 @@ Participantes: Sin registrar
 
 ## Introducción a la reunión.
 
-***
+
 
 
 Luego de la reunión anterior comenzamos el encuentro despejando dudas que quedaron de otros compañeros sobre los temas de: metodología de trabajo, temáticas puntuales de la página, tecnologías a usar etc.
@@ -17,7 +17,7 @@ Luego de la reunión anterior comenzamos el encuentro despejando dudas que queda
 
 ## Desarrollo de la reunión.
 
-***
+
 ### Corrección de ortografía y estilos en el documento.
 
 Se corrigieron errores en el formato en el cual estaban escritos los mails dentro del documento.
@@ -35,3 +35,15 @@ Dentro del product backlog se definieron los siguientes requerimientos del sitio
 * La página debe contar con una navegación responsive.
 * El usuario debe poder acceder a planes de asesoramiento personalizados que se ofreceran en el sitio.
 * El usuario debe poder encontrar una sección de experiencias, opiniones y reseñas sobre el _work & holiday_.
+
+## Resumen de la reunión.
+
+Nuestro equipo cuenta con diversidad en cuanto la disponibilidad horaria, acordamos hacer meetings más seguido pero cada uno desarrollará su parte de manera independiente de acuerdo a su capacidad horaria.
+Por cuestiones de fácilidades y demás los que quieran y se sientan más cómodos con la libreria css [Bootstrap](https://getbootstrap.com/) podrán utilizarla en el desarrollo en vez de desarrollar código puro en css.
+Se acordó en que se desarrollará de manera asincrónica el **mapa de sitio** y documentación de la reunión como también se acordó en la próxima meeting juntarnos a debatir sobre cuestiones de diseño y **mvp**.
+
+## Documentos presentados.
+Se presento el documento ["ieee-830 proyecto work and holiday"](https://docs.google.com/document/d/19YqfAZzwFWx_oUYg0EsHXX2_kEUSyP0zVcRGwHgrFl4/edit?usp=sharing)
+
+## Próximas reuniones
+No se acordaron próximas reuniones en esta celebración
