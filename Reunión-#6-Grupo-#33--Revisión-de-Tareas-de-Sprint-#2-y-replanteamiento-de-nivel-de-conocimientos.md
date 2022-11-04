@@ -5,11 +5,11 @@ Fecha: 4/11/2022
 Presentes: Sofía, Agustín, Celeste, Cristian, Paula, Alfredo, Giuliano y Braian ( pudo entrar 30 minutos antes de finalizar reunión)
  Ausentes: Joaquín
 
-         # Introducción a la Reunión
+          ## Introducción a la Reunión
 
 En esta reunión se han revisado las tareas a realizar en el Sprint #2, se ha replanteado el nivel de conocimientos de cada uno y se ha organizado el próximo encuentro, qué tarea se abordará y de qué manera.
 
-        # Desarrollo de la Reunión
+         ## Desarrollo de la Reunión
 
 Hemos revisado las tareas a realizar en el Sprint #2:
 
@@ -19,6 +19,6 @@ Hemos revisado las tareas a realizar en el Sprint #2:
 
 Luego de haber revisado esta lista de tareas, entramos a Planning Poker, para replantearnos nuestro nivel de conocimientos. Por último, entramos a Poker Delegación para decidir grupalmente de qué manera trabajaríamos y por ejemplo como y quién o quiénes dejarían la reunión por asentada en la sección Wiki.
 
-           # Próximas reuniones
+            ## Próximas reuniones
 
 Se acordó realizar un Sprint Planning del Sprint #2 para comenzar a trabajar los formularios en JavaScript  para el día    7-11-2022 a las 18 hs.
