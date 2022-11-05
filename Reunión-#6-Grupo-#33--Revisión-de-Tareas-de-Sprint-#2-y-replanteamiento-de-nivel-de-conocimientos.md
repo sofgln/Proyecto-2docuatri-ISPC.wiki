@@ -11,7 +11,7 @@
  **Ausentes:** Joaquín
  
                               
-                          INTRODUCCIÓN A LA REUNIÓN
+                          [INTRODUCCIÓN A LA REUNIÓN](https://github.com/sofgln/Proyecto-2docuatri-ISPC/wiki/Reuni%C3%B3n-%236-Grupo-%2333--Revisi%C3%B3n-de-Tareas-de-Sprint-%232-y-replanteamiento-de-nivel-de-conocimientos/_edit#INTRODUCCION-A-LA-REUNION)
 
 En esta reunión se han revisado las tareas a realizar en el Sprint #2, se ha replanteado el nivel de conocimientos de cada uno y se ha organizado el próximo encuentro, qué tarea se abordará y de qué manera.
 
